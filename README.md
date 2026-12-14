@@ -142,6 +142,7 @@ replayed by `leanchecker -v` against compiled imports. No external
 Comparator or Nanoda check was run. With the paper source available,
 `python3 scripts/check_sources.py main.tex` checks every index row,
 including the file, namespace, declaration, starting line and conclusion.
-AI assisted the formalization, writing and review. Lean verification
-covers formal statements and proofs. See [NOTICE](NOTICE) and
-[LICENSE](LICENSE) for provenance and licensing.
+[AI involvement and verification](anc/AI-METHODOLOGY.md) describes the
+roles of AI in the formalization, writing and review, and the scope of
+the Lean checks. See [NOTICE](NOTICE) and [LICENSE](LICENSE) for
+provenance and licensing.
