@@ -1,0 +1,574 @@
+{
+  "columns": [
+    "path",
+    "line",
+    "qualified_name",
+    "conclusion_tex"
+  ],
+  "rows": [
+    [
+      "periods/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean",
+      22,
+      "OAI.NumberTheory.Transcendence.CurvePeriods.curvePeriodField",
+      "Public field $F$"
+    ],
+    [
+      "periods/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean",
+      60,
+      "OAI.NumberTheory.Transcendence.CurvePeriods.irrationality_exponent",
+      "Ordinary exponent two"
+    ],
+    [
+      "periods/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean",
+      68,
+      "OAI.NumberTheory.Transcendence.CurvePeriods.polynomial_approximation",
+      "Polynomial approximation"
+    ],
+    [
+      "periods/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean",
+      92,
+      "OAI.NumberTheory.Transcendence.CurvePeriods.simultaneous_approximation",
+      "Simultaneous approximation"
+    ],
+    [
+      "periods/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean",
+      149,
+      "OAI.NumberTheory.Transcendence.CurvePeriods.projective_subspace",
+      "Projective subspace theorem"
+    ],
+    [
+      "periods/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean",
+      186,
+      "OAI.NumberTheory.Transcendence.CurvePeriods.integer_subspace",
+      "Integer subspace theorem (2)"
+    ],
+    [
+      "periods/OAI/NumberTheory/Transcendence/CurvePeriods/PiApproximation.lean",
+      14,
+      "OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.polynomial_approximation",
+      "Polynomial case for $\\pi$"
+    ],
+    [
+      "periods/OAI/NumberTheory/Transcendence/CurvePeriods/PiApproximation.lean",
+      35,
+      "OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.simultaneous_approximation",
+      "Simultaneous case for $\\pi$"
+    ],
+    [
+      "Ridout2/SmoothPart.lean",
+      14,
+      "Ridout2.smoothPart",
+      "Supported part $s_S$"
+    ],
+    [
+      "Ridout2/SmoothPart.lean",
+      153,
+      "Ridout2.prod_padic_int",
+      "Product of finite norms"
+    ],
+    [
+      "Ridout2/CoverToRidout.lean",
+      45,
+      "Ridout2.RidoutBound",
+      "Written bound (1)"
+    ],
+    [
+      "Ridout2/CoverToRidout.lean",
+      89,
+      "Ridout2.TwoPlaceCover",
+      "Scalar cover"
+    ],
+    [
+      "Ridout2/CoverToRidout.lean",
+      132,
+      "Ridout2.cover_gap",
+      "Gap from rational slopes"
+    ],
+    [
+      "Ridout2/CoverToRidout.lean",
+      181,
+      "Ridout2.ridout_of_cover",
+      "Theorem 1"
+    ],
+    [
+      "Ridout2/CoverToRidout.lean",
+      238,
+      "Ridout2.s_unit_of_ridout",
+      "Bound for $S$-units"
+    ],
+    [
+      "Ridout2/CoverToRidout.lean",
+      384,
+      "Ridout2.fixed_base_exponent_of_ridout",
+      "Fixed-base exponent one"
+    ],
+    [
+      "Ridout2/DigitBlocks.lean",
+      21,
+      "Ridout2.prefixDiff",
+      "Difference of prefixes"
+    ],
+    [
+      "Ridout2/DigitBlocks.lean",
+      24,
+      "Ridout2.EqualBlocks",
+      "Block agreement"
+    ],
+    [
+      "Ridout2/DigitBlocks.lean",
+      120,
+      "Ridout2.two_sided_blocks_pow",
+      "Power bound (3)"
+    ],
+    [
+      "Ridout2/DigitBlocks.lean",
+      141,
+      "Ridout2.block_pow_iff_logb",
+      "Equivalence of (3) and (4)"
+    ],
+    [
+      "Ridout2/DigitBlocks.lean",
+      152,
+      "Ridout2.two_sided_blocks_logb",
+      "Logarithmic bound (4)"
+    ],
+    [
+      "Ridout2/DigitBlocks.lean",
+      181,
+      "Ridout2.uniform_periodic_of_ridout",
+      "Periodic segments"
+    ],
+    [
+      "Ridout2/DigitBlocks.lean",
+      310,
+      "Ridout2.mixed_radix_runs",
+      "Mixed-radix runs"
+    ],
+    [
+      "Ridout2/NegativeControls.lean",
+      21,
+      "Ridout2.nonzero_rational_fails",
+      "Nonzero rational targets"
+    ],
+    [
+      "Ridout2/NegativeControls.lean",
+      40,
+      "Ridout2.rational_ridout_iff",
+      "Rational classification"
+    ],
+    [
+      "periods/BetaPeriodsDirect/RegularBeta.lean",
+      46,
+      "BetaPeriodsDirect.beta_one_one_eq_one",
+      "$B(1,1)=1$"
+    ],
+    [
+      "periods/BetaPeriodsDirect/RegularBeta.lean",
+      136,
+      "BetaPeriodsDirect.beta_eq_regular",
+      "Proposition 3"
+    ],
+    [
+      "periods/BetaPeriodsDirect/RegularBeta.lean",
+      144,
+      "BetaPeriodsDirect.beta_quarter_eq",
+      "$B(1/4,1/2)=2\\Omega$"
+    ],
+    [
+      "periods/BetaPeriodsDirect/CurveMembership.lean",
+      24,
+      "BetaPeriodsDirect.coverEq",
+      "Equation of the cover"
+    ],
+    [
+      "periods/BetaPeriodsDirect/CurveMembership.lean",
+      41,
+      "BetaPeriodsDirect.smooth",
+      "Smooth affine curve"
+    ],
+    [
+      "periods/BetaPeriodsDirect/CurveMembership.lean",
+      136,
+      "BetaPeriodsDirect.path_regular",
+      "Path regularity"
+    ],
+    [
+      "periods/BetaPeriodsDirect/CurveMembership.lean",
+      149,
+      "BetaPeriodsDirect.pull",
+      "Pullback of the form"
+    ],
+    [
+      "periods/BetaPeriodsDirect/CurveMembership.lean",
+      158,
+      "BetaPeriodsDirect.beta_mem_periods",
+      "A word of length one"
+    ],
+    [
+      "periods/BetaPeriodsDirect/CurveMembership.lean",
+      167,
+      "BetaPeriodsDirect.beta_rational_mem_periodField",
+      "Field membership"
+    ],
+    [
+      "periods/BetaPeriodsDirect/CurveMembership.lean",
+      176,
+      "BetaPeriodsDirect.betaQ_mem_periodField",
+      "Positive rational arguments"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      14,
+      "Ridout2Oai.pair_height",
+      "Sup norm of the integer pair"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      25,
+      "Ridout2Oai.norm_at_prime",
+      "Isometry on integer inputs"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      29,
+      "Ridout2Oai.curvePeriod_cover",
+      "Membership implies a cover"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      76,
+      "Ridout2Oai.curvePeriod_ridout",
+      "Membership and irrationality give $R$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      83,
+      "Ridout2Oai.integral_word",
+      "Equality of word integrals"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      92,
+      "Ridout2Oai.period_inclusion",
+      "Internal field included in $F$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      102,
+      "Ridout2Oai.exp_criterion",
+      "Exponential criterion"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      122,
+      "Ridout2Oai.log2_data",
+      "$\\log 2$ in $F$ and irrational"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      127,
+      "Ridout2Oai.arctan_half_data",
+      "$\\theta$ in $F$ and irrational"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      155,
+      "Ridout2Oai.pi_ridout2",
+      "$R(\\pi)$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      158,
+      "Ridout2Oai.log2_ridout2",
+      "$R(\\log 2)$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      161,
+      "Ridout2Oai.arctan_half_ridout2",
+      "$R(\\theta)$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      164,
+      "Ridout2Oai.pi_two_sided_blocks_pow",
+      "(3) for $\\pi$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      172,
+      "Ridout2Oai.pi_two_sided_blocks_logb",
+      "(4) for $\\pi$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      180,
+      "Ridout2Oai.pi_mixed_radix_runs",
+      "Extreme runs for $\\pi$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      188,
+      "Ridout2Oai.pi_uniform_periodic_blocks",
+      "Periodic segments for $\\pi$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      191,
+      "Ridout2Oai.pi_fixed_base_exponent_eq_one",
+      "$E_d(\\pi)=1$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      195,
+      "Ridout2Oai.log2_two_sided_blocks_pow",
+      "(3) for $\\log 2$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      203,
+      "Ridout2Oai.log2_two_sided_blocks_logb",
+      "(4) for $\\log 2$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      211,
+      "Ridout2Oai.log2_fixed_base_exponent_eq_one",
+      "$E_d(\\log 2)=1$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      215,
+      "Ridout2Oai.arctan_half_two_sided_blocks_pow",
+      "(3) for $\\theta$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      223,
+      "Ridout2Oai.arctan_half_two_sided_blocks_logb",
+      "(4) for $\\theta$"
+    ],
+    [
+      "periods/Ridout2Oai.lean",
+      231,
+      "Ridout2Oai.arctan_half_fixed_base_exponent_eq_one",
+      "$E_d(\\theta)=1$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      20,
+      "Ridout2Beta.beta_rational_mem_public",
+      "$B_{a,b;m}\\in F$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      24,
+      "Ridout2Beta.betaQ_mem_public",
+      "Complex beta at positive rationals in $F$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      28,
+      "Ridout2Beta.beta_fifth_mem_public",
+      "$B_5\\in F$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      31,
+      "Ridout2Beta.beta_seventh_mem_public",
+      "$B_7\\in F$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      34,
+      "Ridout2Beta.omega_mem_public",
+      "$\\Omega\\in F$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      37,
+      "Ridout2Beta.pi_div_omega_mem_public",
+      "$\\rho\\in F$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      40,
+      "Ridout2Beta.beta_rational_ridout2",
+      "$R(B_{a,b;m})$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      46,
+      "Ridout2Beta.beta_rational_two_sided_blocks_pow",
+      "(3) for $B_{a,b;m}$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      57,
+      "Ridout2Beta.beta_rational_two_sided_blocks_logb",
+      "(4) for $B_{a,b;m}$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      68,
+      "Ridout2Beta.beta_rational_fixed_base_exponent_eq_one",
+      "$E_d(B_{a,b;m})=1$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      75,
+      "Ridout2Beta.beta_fifth_ridout2",
+      "$R(B_5)$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      79,
+      "Ridout2Beta.beta_fifth_two_sided_blocks_pow",
+      "(3) for $B_5$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      88,
+      "Ridout2Beta.beta_fifth_two_sided_blocks_logb",
+      "(4) for $B_5$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      97,
+      "Ridout2Beta.beta_fifth_fixed_base_exponent_eq_one",
+      "$E_d(B_5)=1$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      102,
+      "Ridout2Beta.beta_seventh_ridout2",
+      "$R(B_7)$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      106,
+      "Ridout2Beta.beta_seventh_two_sided_blocks_logb",
+      "(4) for $B_7$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      115,
+      "Ridout2Beta.omega_ridout2_cond",
+      "$R(\\Omega)$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      119,
+      "Ridout2Beta.omega_two_sided_blocks_logb_cond",
+      "(4) for $\\Omega$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      128,
+      "Ridout2Beta.pi_div_omega_ridout2",
+      "$R(\\rho)$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      132,
+      "Ridout2Beta.pi_div_omega_two_sided_blocks_pow",
+      "(3) for $\\rho$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      141,
+      "Ridout2Beta.pi_div_omega_two_sided_blocks_logb",
+      "(4) for $\\rho$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      150,
+      "Ridout2Beta.pi_div_omega_fixed_base_exponent_eq_one",
+      "$E_d(\\rho)=1$"
+    ],
+    [
+      "periods/Ridout2Beta.lean",
+      156,
+      "Ridout2Beta.beta_one_one_not_ridout",
+      "$\\neg R(B(1,1))$"
+    ],
+    [
+      "lemniscate/Ridout2Omega.lean",
+      11,
+      "Ridout2Omega.omega_ridout2",
+      "$R(\\Omega)$"
+    ],
+    [
+      "lemniscate/Ridout2Omega.lean",
+      16,
+      "Ridout2Omega.omega_two_sided_blocks_pow",
+      "(3) for $\\Omega$"
+    ],
+    [
+      "lemniscate/Ridout2Omega.lean",
+      25,
+      "Ridout2Omega.omega_two_sided_blocks_logb",
+      "(4) for $\\Omega$"
+    ],
+    [
+      "lemniscate/Ridout2Omega.lean",
+      33,
+      "Ridout2Omega.omega_uniform_periodic_blocks",
+      "Periodic segments"
+    ],
+    [
+      "lemniscate/Ridout2Omega.lean",
+      36,
+      "Ridout2Omega.omega_mixed_radix_runs",
+      "Mixed-radix runs"
+    ],
+    [
+      "lemniscate/Ridout2Omega.lean",
+      44,
+      "Ridout2Omega.omega_fixed_base_exponent_eq_one",
+      "$E_d(\\Omega)=1$"
+    ],
+    [
+      "lemniscate/LemniscateDyadic/SignedBins.lean",
+      174,
+      "LemniscateDyadic.ExcludesProfileTuple",
+      "Tuple hypotheses"
+    ],
+    [
+      "lemniscate/LemniscateDyadic/SignedBins.lean",
+      187,
+      "LemniscateDyadic.omega_signed_of_capacity",
+      "General offset"
+    ],
+    [
+      "lemniscate/LemniscateDyadic/SignedBins.lean",
+      393,
+      "LemniscateDyadic.omega_siegel_landau_twosided_finite_S_symmetric",
+      "Symmetric"
+    ],
+    [
+      "lemniscate/LemniscateDyadic/SignedBins.lean",
+      400,
+      "LemniscateDyadic.omega_siegel_landau_twosided_finite_S_symmetric_sharp",
+      "Refined symmetric"
+    ],
+    [
+      "lemniscate/LemniscateDyadic/SignedBins.lean",
+      407,
+      "LemniscateDyadic.omega_siegel_landau_twosided_finite_S_signed",
+      "Signed"
+    ],
+    [
+      "lemniscate/LemniscateDyadic/SignedBins.lean",
+      414,
+      "LemniscateDyadic.omega_siegel_landau_twosided_finite_S_signed_sharp",
+      "Theorem 5"
+    ],
+    [
+      "lemniscate/LemniscateDyadic/SignedBins.lean",
+      472,
+      "LemniscateDyadic.omega_signed_nonprime",
+      "Nonprime support"
+    ]
+  ]
+}

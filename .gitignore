@@ -1,0 +1,8 @@
+.lake/
+*.olean*
+*.ilean*
+.DS_Store
+/lemniscate/vendor/
+/periods/OAI/**/*.lean
+!/periods/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean
+!/periods/OAI/NumberTheory/Transcendence/CurvePeriods/PiApproximation.lean

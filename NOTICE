@@ -1,0 +1,32 @@
+From Curve Periods to Two-Sided Finite-Prime Digit Bounds
+Copyright 2026 Mick Darling, Dollhouse Research
+
+The original Lean modules and supporting code are licensed under the
+Apache License, Version 2.0. See LICENSE.
+
+OpenAI, openai/math, CurvePeriods
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1
+The files ApproximationAndSubspace.lean and PiApproximation.lean in
+periods/OAI/NumberTheory/Transcendence/CurvePeriods are unmodified OpenAI
+sources under Apache-2.0. The other modules listed in anc/openai.tsv
+are separately fetched from the same revision under that license.
+Paths in the manifest are relative to the upstream lean directory.
+OpenAI supplies the curve-period field, approximation theorems and
+subspace theorems. The downstream developments are by Dollhouse Research.
+
+The portable core adapts definitions and proofs from CM Periods Ridout
+(FinitePrimes, Profiles, Bounds) and ArctanPartlySmooth (Statements,
+Corollaries) by Mick Darling. The latter credits pi-same-base, Shawn
+Krisman's log-base-b-irrationality-exponent and Yin-Kai Yu's
+pi-base-b-irrationality-exponent. The former credits the proof
+architecture of lemniscate-partly-smooth.
+
+LemniscateDyadic (except the two SignedBins files) and the Chudnovsky
+fetch script come from Mick Darling's Apache-2.0 project
+https://github.com/DollhouseMCP/lemniscate-partly-smooth
+at 812931454528363fd8485e6e27dd76af69b1d962.
+The separate Lean sources by Gregory V. Chudnovsky
+at https://arxiv.org/abs/2610.26539v1 are fetched for
+the lemniscate build. Their own rights and notices apply. That
+snapshot includes an earlier OAI source tree with its own provenance
+and Apache-2.0 notices. It is isolated from the CurvePeriods build.

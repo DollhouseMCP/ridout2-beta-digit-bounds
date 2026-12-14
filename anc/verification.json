@@ -1,0 +1,158 @@
+{
+  "lean": "leanprover/lean4:v4.34.1",
+  "pins": {
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+    "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+    "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+    "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+    "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+    "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+    "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+    "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204"
+  },
+  "upstream": {
+    "repository": "https://github.com/openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "license": "Apache-2.0",
+    "direct": 43,
+    "main_including_direct": 951,
+    "with_optional_pi": 952
+  },
+  "axioms": {
+    "Ridout2": {
+      "printed": 98,
+      "by_dependencies": {
+        "propext, Classical.choice, Quot.sound": 96,
+        "propext": 1,
+        "propext, Quot.sound": 1
+      },
+      "theorems": 78
+    },
+    "SignedBins": {
+      "printed": 31,
+      "by_dependencies": {
+        "propext, Quot.sound": 4,
+        "none": 2,
+        "propext, Classical.choice, Quot.sound": 25
+      },
+      "theorems": 23
+    },
+    "BetaPeriodsDirect": {
+      "printed": 85,
+      "by_dependencies": {
+        "propext, Classical.choice, Quot.sound": 82,
+        "propext": 2,
+        "none": 1
+      },
+      "theorems": 40
+    },
+    "Ridout2Oai": {
+      "printed": 24,
+      "by_dependencies": {
+        "propext, Classical.choice, Quot.sound": 23,
+        "none": 1
+      },
+      "theorems": 23
+    },
+    "Ridout2Beta": {
+      "printed": 23,
+      "by_dependencies": {
+        "propext, Classical.choice, Quot.sound": 23
+      },
+      "theorems": 23
+    },
+    "Ridout2Omega": {
+      "printed": 6,
+      "by_dependencies": {
+        "propext, Classical.choice, Quot.sound": 6
+      },
+      "theorems": 6
+    },
+    "Upstream": {
+      "printed": 7,
+      "by_dependencies": {
+        "propext, Classical.choice, Quot.sound": 7
+      },
+      "theorems": 7
+    }
+  },
+  "scope": "Recorded Lean axiom prints. The two adapters and direct beta include generated constants. Upstream covers five main and two optional declarations.",
+  "replayed_against_compiled_imports": [
+    "BetaPeriodsDirect",
+    "BetaPeriodsDirect.AxiomsCheck",
+    "BetaPeriodsDirect.CurveMembership",
+    "BetaPeriodsDirect.RegularBeta",
+    "LemniscateDyadic.SignedBins",
+    "LemniscateDyadic.SignedBinsAxiomsCheck",
+    "LemniscateDyadic.TwoSided",
+    "OAI.NumberTheory.Transcendence.CurvePeriods.ApproximationAndSubspace",
+    "Ridout2",
+    "Ridout2.AxiomsCheck",
+    "Ridout2.CoverToRidout",
+    "Ridout2.DigitBlocks",
+    "Ridout2.NegativeControls",
+    "Ridout2.SmoothPart",
+    "Ridout2Beta",
+    "Ridout2Oai",
+    "Ridout2Omega"
+  ],
+  "external_checkers_run": [],
+  "measurements": {
+    "platform": "Mac Studio, Apple M4 Max, 128 GiB",
+    "main_segments": [
+      "slice",
+      "main"
+    ],
+    "main_wall_seconds": 8708.99,
+    "main_sampled_group_peak_GiB": 15.53,
+    "method": "Sum of timed invocations, including interrupted work, excluding the pause, optional target, adapters and replay. Group RSS samples may double-count shared pages or miss peaks. The unified increment reuses compiled dependencies.",
+    "invocations": {
+      "slice": {
+        "seconds": 1498.34,
+        "maximum_rss_bytes": 1738702848,
+        "sampled_group_peak_bytes": 10728718336
+      },
+      "main": {
+        "seconds": 7210.65,
+        "maximum_rss_bytes": 7531642880,
+        "sampled_group_peak_bytes": 16670031872
+      },
+      "pi": {
+        "seconds": 66.84,
+        "maximum_rss_bytes": 2950840320,
+        "sampled_group_peak_bytes": 3843325952
+      },
+      "oai_replay": {
+        "seconds": 110.62,
+        "maximum_rss_bytes": 5818630144,
+        "sampled_group_peak_bytes": 6518194176
+      },
+      "adapter_replay": {
+        "seconds": 677.65,
+        "maximum_rss_bytes": 5817876480,
+        "sampled_group_peak_bytes": 6517489664
+      },
+      "adapter": {
+        "seconds": 152.67,
+        "maximum_rss_bytes": 6868090880,
+        "sampled_group_peak_bytes": 7774568448
+      },
+      "unified_increment": {
+        "seconds": 413.25,
+        "maximum_rss_bytes": 6833405952
+      },
+      "direct_build": {
+        "seconds": 769.03,
+        "maximum_rss_bytes": 3622813696
+      }
+    }
+  },
+  "original_manifest_sha256": {
+    "Ridout2": "ca7b7d57d986b2abebfa73d0dcfa5cffa692617fc4dc9d4ea48cab0760217ce8",
+    "SignedBins": "f31b06af43a6f7dc8acd098c03d8ce8ea8a50dfa002e28e6ac9255d3aebef425",
+    "BetaPeriodsDirect": "342f54954a10a40b8c411a8b8771dbe9882b5f2e940b7533f0ff9a348e54a6fe",
+    "Ridout2Oai": "cf0738513e8cfaad33876983b80bcc8600b434bb1b44aeeb98aa78a5ba136a24",
+    "Ridout2Beta": "753849bea4ae67a6fe6059c683c7f5142cacd23b9e5d912618759798f9cdc850"
+  }
+}
